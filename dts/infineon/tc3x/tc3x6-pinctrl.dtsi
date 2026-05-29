@@ -1,0 +1,51 @@
+/*
+* Copyright (c) 2024 Infineon Technologies AG
+* SPDX-License-Identifier: Apache-2.0
+*/
+
+&p00 {
+	ngpios = <13>;
+	gpio-reserved-ranges = <10 2>;
+};
+&p02 {
+	ngpios = <9>;
+};
+&p10 {
+	ngpios = <7>;
+};
+&p11 {
+	ngpios = <13>;
+	gpio-reserved-ranges = <4 2>, <7 1>;
+};
+&p13 {
+	ngpios = <4>;
+};
+&p14 {
+	ngpios = <11>;
+	gpio-reserved-ranges = <7 1>, <9 1>;
+};
+&p15 {
+	ngpios = <9>;
+};
+&p20 {
+	ngpios = <15>;
+	gpio-reserved-ranges = <1 1>, <4 2>;
+};
+&p21 {
+	ngpios = <8>;
+	gpio-reserved-ranges = <1 1>;
+};
+&p22 {
+	ngpios = <4>;
+};
+&p23 {
+	ngpios = <4>;
+	gpio-reserved-ranges = <2 1>;
+};
+&p32 {
+	ngpios = <5>;
+	gpio-reserved-ranges = <2 2>;
+};
+&p33 {
+	ngpios = <14>;
+};
